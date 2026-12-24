@@ -1,63 +1,72 @@
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import classification_report, accuracy_score
-import random
-import time
+<div align="center">
 
-# 1. Generate Synthetic Data
-def generate_synthetic_data(n_samples=1000):
-    np.random.seed(42)
-    temperature = np.random.normal(70, 10, n_samples)
-    vibration = np.random.normal(3, 1, n_samples)
-    current = np.random.normal(10, 2, n_samples)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+I%27m+Selvakumar+S;B.Tech+IT+Final+Year+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast)](https://git.io/typing-svg)
 
-    # Simple failure condition: high vibration + high temperature
-    failure = ((temperature > 85) & (vibration > 4)).astype(int)
+### 🚀 Building real projects. Learning in public.
 
-    df = pd.DataFrame({
-        'temperature': temperature,
-        'vibration': vibration,
-        'current': current,
-        'failure': failure
-    })
+📍 Chennai, Tamil Nadu, India &nbsp;•&nbsp; 🎓 B.Tech Information Technology, Meenakshi College of Engineering &nbsp;•&nbsp; 🎓 Graduating 2027
 
-    return df
+</div>
 
-# 2. Train Model
-def train_model(df):
-    X = df[['temperature', 'vibration', 'current']]
-    y = df['failure']
-    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+---
 
-    clf = RandomForestClassifier(n_estimators=100, random_state=42)
-    clf.fit(X_train, y_train)
+### 👨‍💻 About Me
 
-    y_pred = clf.predict(X_test)
-    print("Model Accuracy:", accuracy_score(y_test, y_pred))
-    print("\nClassification Report:\n", classification_report(y_test, y_pred))
+- 🔭 Final-year B.Tech IT student building **full-stack web apps, AI agents and mobile-first projects**
+- 🌱 Currently learning **AI/ML, AWS and Full Stack Development**
+- 💡 I like turning ideas into live, working demos — not just code on a screen
+- 🎯 Goal: **Full Stack Developer** role after graduation
 
-    return clf
+### 🛠️ Tech Stack
 
-# 3. Simulate Real-time Monitoring
-def simulate_real_time_monitoring(model, n_iterations=20, delay=1.0):
-    print("\n--- Real-Time Monitoring Simulation ---")
-    for i in range(n_iterations):
-        temp = np.random.normal(70, 10)
-        vib = np.random.normal(3, 1)
-        curr = np.random.normal(10, 2)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-        features = np.array([[temp, vib, curr]])
-        prediction = model.predict(features)[0]
-        status = "FAILURE RISK" if prediction == 1 else "NORMAL"
+### 📌 Featured Projects
 
-        print(f"[{i+1}] Temp: {temp:.2f}°C | Vib: {vib:.2f}mm/s | Curr: {curr:.2f}A => Status: {status}")
-        time.sleep(delay)
+| Project | What it is | Live |
+|---|---|---|
+| **Project Nexus** | Autonomous AI Agent Platform — FastAPI + React, multi-agent system with planner, 5 specialised agents, safe tools, SQLite memory and approvals. My B.Tech final-year project. | [Repo](https://github.com/sksselva123/project-nexus) |
+| **Blessy Song** | Music player web app — 18 Tamil songs, 3-screen mobile-first design, search, favourites and a live player. | [Live Site](https://belsong.vercel.app) · [Repo](https://github.com/sksselva123/My-song) |
+| **AI Pothole Reporter** | Report road potholes with AI — PWA with photo report, map and tracking. | [Live Site](https://ai-pothole-reporter.vercel.app) |
 
-# Run the simulation
-if __name__ == "__main__":
-    data = generate_synthetic_data()
-    model = train_model(data)
-    simulate_real_time_monitoring(model)
+### 📊 GitHub Stats
+
+<div align="center">
+
+![Selvakumar's GitHub stats](https://github-readme-stats.vercel.app/api?username=sksselva123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sksselva123&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sksselva123&theme=tokyonight&hide_border=true)
+
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/sksselva123/sksselva123/output/github-contribution-grid-snake.svg)
+
+</div>
+
+### 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/selvakumar-selva)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sksselva373@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sksselva123)
+
+---
+
+<div align="center">
+
+⭐️ From [sksselva123](https://github.com/sksselva123) — *Code. Build. Ship.*
+
+</div>
