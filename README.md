@@ -1,6 +1,10 @@
 <div align="center">
 
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Selvakumar%20S&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20IT%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=16&descAlignY=58)
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+I%27m+Selvakumar+S;B.Tech+IT+Final+Year+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=sksselva123&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)
 
 ### 🚀 Building real projects. Learning in public.
 
@@ -68,5 +72,7 @@
 <div align="center">
 
 ⭐️ From [sksselva123](https://github.com/sksselva123) — *Code. Build. Ship.*
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer&animation=fadeIn)
 
 </div>
